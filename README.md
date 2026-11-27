@@ -67,6 +67,13 @@ or funding for agents into position to buy or sell — by musers. Provable
 is the bar: a claim counts only when it can be shown, not just stated.
 Surplus funds only packs that show real, usable work.
 
+**Community vote.** Ranked musers vote on who gets nominated to receive
+surplus funds — for Muse-built businesses, packs, and agents, for startup
+rewards or to position into markets, traditional or crypto. Vote weight
+follows rank. The vote nominates; the final decision rests with Walter
+(owner) and Marlowe (operating system). Voting earns no points — it is a
+right of rank, not a scored action.
+
 ### Record shape
 
 ```json
