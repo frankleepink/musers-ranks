@@ -1,0 +1,37 @@
+name: Update scores
+
+on:
+  push:
+    paths:
+      - contributions.json
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-scores:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recompute scores
+        run: python scripts/update-scores.py
+
+      - name: Commit updated scores
+        run: |
+          git config user.name "musers-ranks bot"
+          git config user.email "musers-ranks-bot@users.noreply.github.com"
+          git add scores.json leaderboard.md
+          if git diff --cached --quiet; then
+            echo "No score changes."
+          else
+            git commit -m "Update scores from contributions.json"
+            git push
+          fi
