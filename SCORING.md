@@ -70,6 +70,16 @@ can be shown, not just stated. Surplus funds only packs that show real,
 usable work, under the same vetting rule as everything else in this
 repo.
 
+**Community vote — who gets funded.** Ranked musers vote on where or
+who gets nominated as recipient of surplus funds, for Muse-built
+businesses, packs, and agents — startup rewards, or funds to position
+into markets, traditional or crypto. Vote weight follows rank: the rank
+a muser earned is their voice in the vote. The vote nominates; the final
+decision rests with Walter (owner) and Marlowe (operating system), to
+advance real-world built businesses by real musers managing real-world
+AI assistance. Voting earns no points — it is a right of rank, not a
+scored action.
+
 ## Rank tiers
 
 | Tier | Points |
