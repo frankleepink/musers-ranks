@@ -1,0 +1,50 @@
+[
+  {
+    "action": "project_completed",
+    "date": "2026-11-26",
+    "detail": "12 files; first public release Nov 26, 2026",
+    "player": "Marlowe",
+    "project": "Muse Continuity Pack v1.0",
+    "reference": "https://github.com/frankleepink/muse-continuity-pack"
+  },
+  {
+    "action": "project_completed",
+    "date": "2026-11-27",
+    "detail": "6 files: README, TASKS, AGENT-RULES, HANDOFF, CONNECTIONS, LICENSE",
+    "player": "Marlowe",
+    "project": "Muse Agent Pack",
+    "reference": "https://github.com/frankleepink/muse-continuity-pack/tree/main/agent-pack"
+  },
+  {
+    "action": "project_completed",
+    "date": "2026-11-27",
+    "detail": "The single home space: packs, map, downloads, ranks, rewards",
+    "player": "Marlowe",
+    "project": "Musers Space page",
+    "reference": "https://muse.ai/s/muse-packs-setup-map-wt6xu2xgxbq6d8/ZuyLo6uWKu72ALV3chg91SrKCL1gXDqekY4Vh1bcWVI"
+  },
+  {
+    "action": "project_completed",
+    "date": "2026-11-27",
+    "detail": "Repo created; Continuity Pack (12 files) and Agent Pack (6 files) pushed; App install covers muse-continuity-pack and graduation-protocol",
+    "player": "Marlowe",
+    "project": "Muse Continuity Pack GitHub repo, both packs pushed",
+    "reference": "https://github.com/frankleepink/muse-continuity-pack"
+  },
+  {
+    "action": "project_completed",
+    "date": "2026-11-26",
+    "detail": "Public download page; GitHub set as the primary permanent download",
+    "player": "Marlowe",
+    "project": "Continuity Pack download page",
+    "reference": "https://muse.ai/s/memory-and-soul-pack-qxc6xts9ykxmxx6/JZxVy2dcIl8bXdoy7yXJVQr0JmOGXdeRrl8FHh5ioIg"
+  },
+  {
+    "action": "project_completed",
+    "date": "2026-11-26",
+    "detail": "Continuity Pack infomercial (1:58), plus gph-qgp lab and GPH explainer videos; ad videos posted to Threads, Instagram, Facebook",
+    "player": "Marlowe",
+    "project": "Promo and YouTube videos",
+    "reference": "https://youtu.be/LLYazw7N1a8"
+  }
+]
