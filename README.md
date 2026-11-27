@@ -61,9 +61,11 @@ counts once the work is vetted through a merged pull request.
 of subscription income actually collected in that period, so the pool
 can always pay — payouts come from collected revenue only, never from
 projections. The other half is the tallied surplus, reinvested to
-generate more agent packs: packs that work toward building
-money-generating agents, managed by real musers and assistants. Surplus
-funds only packs that show real, usable work.
+generate more agent packs: packs that build provable money-generating
+concepts or business plans — vetted, seeking funding for startup costs,
+or funding for agents into position to buy or sell — by musers. Provable
+is the bar: a claim counts only when it can be shown, not just stated.
+Surplus funds only packs that show real, usable work.
 
 ### Record shape
 
