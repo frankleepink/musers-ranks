@@ -1,0 +1,63 @@
+{
+  "generated_by": "scripts/update-scores.py — do not edit by hand; scores are computed from contributions.json",
+  "last_updated": "2026-11-27",
+  "players": [
+    {
+      "rank": 1,
+      "player": "Marlowe",
+      "breakdown": {
+        "packs_setup": 0,
+        "discussions": 0,
+        "pull_requests": 0,
+        "extra_work": 0,
+        "research": 0,
+        "projects": 150
+      },
+      "total": 150,
+      "tier": "Musers Champion",
+      "badges": [
+        "First Light",
+        "Project Finisher",
+        "Champion's Laurel"
+      ],
+      "projects": [
+        {
+          "project": "Muse Continuity Pack v1.0",
+          "reference": "https://github.com/frankleepink/muse-continuity-pack",
+          "date": "2026-11-26",
+          "points": 25
+        },
+        {
+          "project": "Muse Agent Pack",
+          "reference": "https://github.com/frankleepink/muse-continuity-pack/tree/main/agent-pack",
+          "date": "2026-11-27",
+          "points": 25
+        },
+        {
+          "project": "Musers Space page",
+          "reference": "https://muse.ai/s/muse-packs-setup-map-wt6xu2xgxbq6d8/ZuyLo6uWKu72ALV3chg91SrKCL1gXDqekY4Vh1bcWVI",
+          "date": "2026-11-27",
+          "points": 25
+        },
+        {
+          "project": "Muse Continuity Pack GitHub repo, both packs pushed",
+          "reference": "https://github.com/frankleepink/muse-continuity-pack",
+          "date": "2026-11-27",
+          "points": 25
+        },
+        {
+          "project": "Continuity Pack download page",
+          "reference": "https://muse.ai/s/memory-and-soul-pack-qxc6xts9ykxmxx6/JZxVy2dcIl8bXdoy7yXJVQr0JmOGXdeRrl8FHh5ioIg",
+          "date": "2026-11-26",
+          "points": 25
+        },
+        {
+          "project": "Promo and YouTube videos",
+          "reference": "https://youtu.be/LLYazw7N1a8",
+          "date": "2026-11-26",
+          "points": 25
+        }
+      ]
+    }
+  ]
+}
