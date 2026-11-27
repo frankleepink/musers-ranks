@@ -54,6 +54,18 @@ study post — no hidden rates, no invented figures here. Payment is
 arranged directly between the requester and the contributor; this repo
 records the contribution and the rank, it does not process payments.
 
+**The 2:1 rule — payouts never exceed half of collected income.**
+Total reward payouts in any period are capped at 50% of subscription
+income actually collected in that period, so the pool can always pay.
+Payouts are computed from collected revenue only, never from projected
+or promised income.
+
+**The surplus is reinvested.** The other half — the tallied surplus —
+funds new agent packs: packs that work toward building money-generating
+agents, managed by real musers and assistants. Surplus funds only packs
+that show real, usable work, under the same vetting rule as everything
+else in this repo.
+
 ## Rank tiers
 
 | Tier | Points |
