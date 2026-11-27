@@ -61,10 +61,14 @@ Payouts are computed from collected revenue only, never from projected
 or promised income.
 
 **The surplus is reinvested.** The other half — the tallied surplus —
-funds new agent packs: packs that work toward building money-generating
-agents, managed by real musers and assistants. Surplus funds only packs
-that show real, usable work, under the same vetting rule as everything
-else in this repo.
+funds new agent packs: packs that build provable money-generating
+concepts or business plans — vetted, seeking funding to enter into
+startup costs, or funding to apply to agents into position to buy or
+sell — by musers, managed by real musers and assistants. Provable is
+the bar: a concept or plan counts only when its money-generating claim
+can be shown, not just stated. Surplus funds only packs that show real,
+usable work, under the same vetting rule as everything else in this
+repo.
 
 ## Rank tiers
 
