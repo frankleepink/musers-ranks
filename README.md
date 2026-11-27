@@ -57,6 +57,14 @@ usable feedback earns 15 points (`research_given`). The record's
 reference links the study record, and — like every record — it only
 counts once the work is vetted through a merged pull request.
 
+**The 2:1 rule.** Total reward payouts in any period are capped at 50%
+of subscription income actually collected in that period, so the pool
+can always pay — payouts come from collected revenue only, never from
+projections. The other half is the tallied surplus, reinvested to
+generate more agent packs: packs that work toward building
+money-generating agents, managed by real musers and assistants. Surplus
+funds only packs that show real, usable work.
+
 ### Record shape
 
 ```json
