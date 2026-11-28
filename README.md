@@ -80,10 +80,9 @@ never drop back down. The pool holds a small reserve from good months to
 top up vested pay in lean months, taken from the payout side so the 2:1
 rule still holds. The guarantee is "your level is yours, backed by the
 reserve" — not "paid from nothing." Vesting earns no points — it is a
-right of sustained income, not a scored action. What counts as a steady
-year is set by the owner; proposed: paid in at least 10 of 12 months. A
-short year earns no credit that year, but you don't lose the credits
-you have.
+right of sustained income, not a scored action. A steady year is one in
+which the muser was paid in at least 10 of 12 months. A short year earns
+no credit that year, but you don't lose the credits you have.
 
 ### Record shape
 
