@@ -80,6 +80,18 @@ advance real-world built businesses by real musers managing real-world
 AI assistance. Voting earns no points — it is a right of rank, not a
 scored action.
 
+**Vesting — five credits locks your pay level in.** One credit for every
+year you earn steady income through the system. Five credits, and your
+pay level locks in as a floor — you never drop back down. To make that
+floor real, the pool holds a small reserve from good months to top up
+vested pay in lean months. The reserve comes out of the payout side, so
+the 2:1 rule still holds. The guarantee is "your level is yours, backed
+by the reserve" — not "paid from nothing." Vesting earns no points — it
+is a right of sustained income, not a scored action. What counts as a
+steady year is set by the owner; proposed: paid in at least 10 of 12
+months. A short year earns no credit that year, but you don't lose the
+credits you have.
+
 ## Rank tiers
 
 | Tier | Points |
